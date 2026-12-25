@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Di sản Văn hóa Phi vật thể Ninh Bình: Tinh hoa Ẩm thực và Sản vật Địa phương</title>
+  <title>Tổ 4 — Ẩm thực và Sản vật Địa phương Ninh Bình | Di sản Văn hóa Phi vật thể</title>
+  <meta property="og:title" content="Tổ 4 — Ẩm thực và Sản vật Địa phương Ninh Bình" />
+  <meta property="og:description" content="Di sản Văn hóa Phi vật thể Ninh Bình: Tinh hoa Ẩm thực và Sản vật Địa phương — Sản phẩm của Tổ 4." />
+  <meta property="og:image" content="https://trungnihboss.github.io/san-pham-to-4/assets/cover-bg-trangan.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet" />
@@ -753,6 +756,182 @@
       font-size: 12.5px;
       line-height: 1.45;
       color: rgba(247, 243, 236, 0.84);
+    }
+
+    /* Enhanced Cover Layout (Slide 1 - Tổ 4) */
+    .cover-grid {
+      display: grid;
+      grid-template-columns: 1.26fr 0.74fr;
+      gap: 38px;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+    }
+    .cover-left {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      min-width: 0;
+    }
+    .cover-top-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .cover-team-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #D4A373, #F4E1B0);
+      color: #102A20;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      box-shadow: 0 8px 22px rgba(212, 163, 115, 0.38);
+    }
+    .cover-eyebrow-text {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #F4E1B0;
+    }
+    .cover-main-title {
+      font-family: var(--font-display);
+      font-size: 46px;
+      font-weight: 800;
+      line-height: 1.12;
+      color: #FFFBF4;
+      margin-bottom: 12px;
+    }
+    .cover-main-sub {
+      display: block;
+      margin-top: 8px;
+      font-size: 23px;
+      font-style: italic;
+      font-weight: 600;
+      color: #E9C89B;
+      line-height: 1.28;
+    }
+    .cover-badges {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      width: 100%;
+      margin-bottom: 22px;
+    }
+    .cover-badges .hero-badge-card {
+      padding: 12px 13px;
+    }
+    .cover-badges .hero-badge-num {
+      font-size: 21px;
+    }
+    .cover-badges .hero-badge-desc {
+      font-size: 11.8px;
+      line-height: 1.42;
+    }
+    .cover-art-card {
+      position: relative;
+      width: 100%;
+      height: 536px;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1.5px solid rgba(244, 225, 176, 0.44);
+      box-shadow: 0 28px 66px rgba(0, 0, 0, 0.56), 0 0 0 1px rgba(212, 163, 115, 0.22);
+      background: #0E231A;
+      transform-style: preserve-3d;
+      transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateZ(0);
+      transition: transform 0.22s ease-out, box-shadow 0.35s ease;
+    }
+    .cover-art-card::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border-radius: 15px;
+      border: 1px solid rgba(244, 225, 176, 0.28);
+      pointer-events: none;
+      z-index: 4;
+    }
+    .cover-art-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(280px circle at var(--gx, 50%) var(--gy, 50%), rgba(244, 225, 176, 0.24), transparent 65%);
+      opacity: 0;
+      transition: opacity 0.28s ease;
+      z-index: 5;
+    }
+    .cover-art-card:hover {
+      box-shadow: 0 34px 76px rgba(0, 0, 0, 0.66), 0 0 0 1px rgba(244, 225, 176, 0.62);
+    }
+    .cover-art-card:hover::after {
+      opacity: 1;
+    }
+    .cover-art-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 1.2s var(--ease-cinematic);
+    }
+    .cover-art-card:hover img {
+      transform: scale(1.05);
+    }
+    .cover-card-seal {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      z-index: 6;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(14, 34, 25, 0.84);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(244, 225, 176, 0.56);
+      color: #F4E1B0;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .cover-card-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 6;
+      padding: 58px 22px 22px;
+      background: linear-gradient(to top, rgba(8, 20, 15, 0.95) 0%, rgba(10, 26, 19, 0.78) 58%, transparent 100%);
+    }
+    .cover-card-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #F4E1B0;
+      margin-bottom: 5px;
+    }
+    .cover-card-heading {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #FFFBF4;
+      margin-bottom: 6px;
+    }
+    .cover-card-meta {
+      font-size: 12px;
+      color: rgba(233, 200, 155, 0.88);
+      letter-spacing: 0.03em;
     }
 
     /* Action / Secret Button */
@@ -1521,8 +1700,8 @@
         <!-- ==================== SLIDE 1: COVER ==================== -->
         <section class="slide theme-jade active" data-slide="1" data-chapter="intro">
           <div class="slide-bg">
-            <img class="bg-photo" referrerpolicy="no-referrer"
-              src="https://thungnham.com/wp-content/uploads/2024/03/khu-du-lich-trang-an-2.webp"
+            <img class="bg-photo"
+              src="assets/cover-bg-trangan.jpg"
               alt="Quần thể danh thắng Tràng An, Ninh Bình"
               onerror="applyArtFallback(this, 'trangan')" />
             <div class="bg-scrim"></div>
@@ -1532,46 +1711,162 @@
               <path d="M740 430 L835 280 L915 390 L1020 225 L1120 385 L1210 290 L1280 390" stroke="#D4A373" stroke-width="1.2" opacity="0.55" />
             </svg>
           </div>
-          <div class="slide-inner" style="justify-content:center;align-items:flex-start;padding:54px 78px;">
-            <div class="eyebrow stagger" style="--d:0;color:#F4E1B0;">
-              <span class="eyebrow-line"></span>
-              Di sản Văn hóa Phi vật thể Ninh Bình • Phiên bản Tương tác
-            </div>
-            <h1 class="stagger" style="--d:1;font-family:var(--font-display);font-size:54px;font-weight:800;line-height:1.1;max-width:1080px;color:#FFFBF4;margin-bottom:14px;">
-              Hương vị Cố đô<br />
-              <span style="color:#E9C89B;font-style:italic;font-weight:600;">Di sản sống trong từng món ăn</span>
-            </h1>
-            <p class="stagger" style="--d:2;font-family:var(--font-display);font-style:italic;font-size:18px;line-height:1.55;max-width:780px;color:rgba(244,225,176,0.92);margin-bottom:24px;">
-              “Núi đá vôi giữ hồn nghìn năm Đại Cồ Việt; đồng trũng và biển bồi dâng trọn tinh túy ẩm thực Ninh Bình.”
-            </p>
-            <div class="hero-badges stagger" style="--d:3;">
-              <div class="hero-badge-card">
-                <div class="hero-badge-num">1.000+ năm</div>
-                <div class="hero-badge-desc">Dấu ấn Kinh đô Hoa Lư (968–1010) thời Đinh – Tiền Lê hòa quyện phong vị dân gian cổ truyền.</div>
+          <div class="slide-inner" style="padding:44px 64px 42px;justify-content:center;">
+            <div class="cover-grid">
+              <div class="cover-left">
+                <div class="cover-top-bar stagger" style="--d:0;">
+                  <span class="cover-team-pill">★ Tổ 4</span>
+                  <span class="cover-eyebrow-text">Di sản Văn hóa Phi vật thể Ninh Bình</span>
+                </div>
+                <h1 class="cover-main-title stagger" style="--d:1;">
+                  Ẩm thực và Sản vật<br />Địa phương Ninh Bình
+                  <span class="cover-main-sub">Hương vị Cố đô • Di sản sống trong từng món ăn</span>
+                </h1>
+                <p class="stagger" style="--d:2;font-family:var(--font-display);font-style:italic;font-size:16.5px;line-height:1.52;max-width:680px;color:rgba(244,225,176,0.92);margin-bottom:20px;">
+                  “Núi đá vôi giữ hồn nghìn năm Đại Cồ Việt; đồng trũng và biển bồi dâng trọn tinh túy ẩm thực Ninh Bình.”
+                </p>
+                <div class="cover-badges stagger" style="--d:3;">
+                  <div class="hero-badge-card">
+                    <div class="hero-badge-num">1.000+ năm</div>
+                    <div class="hero-badge-desc">Dấu ấn Kinh đô Hoa Lư (968–1010) thời Đinh – Tiền Lê hòa quyện phong vị dân gian cổ truyền.</div>
+                  </div>
+                  <div class="hero-badge-card">
+                    <div class="hero-badge-num">3 miền sinh thái</div>
+                    <div class="hero-badge-desc">Giao thoa núi đá vôi, đồng bằng chiêm trũng và bãi bồi ven biển Kim Sơn tạo nguồn nguyên liệu bản địa hiếm có.</div>
+                  </div>
+                  <div class="hero-badge-card">
+                    <div class="hero-badge-num">1.001 OCOP</div>
+                    <div class="hero-badge-desc">Hơn một nghìn đặc sản đạt chuẩn từ 3 sao trở lên, đưa ẩm thực đất Cố đô vươn tầm quốc gia.</div>
+                  </div>
+                </div>
+                <div class="stagger" style="--d:4;display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+                  <button class="btn-hero" id="btnStartJourney" type="button">
+                    Bắt đầu hành trình
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                  </button>
+                  <span style="font-size:12.5px;color:rgba(233,200,155,0.85);letter-spacing:0.03em;">
+                    16 Slide điện ảnh • Sản phẩm của Tổ 4 • Phím ← →, P, M
+                  </span>
+                </div>
               </div>
-              <div class="hero-badge-card">
-                <div class="hero-badge-num">3 miền sinh thái</div>
-                <div class="hero-badge-desc">Giao thoa núi đá vôi, đồng bằng chiêm trũng và bãi bồi ven biển Kim Sơn tạo nguồn nguyên liệu bản địa hiếm có.</div>
+              <div class="stagger" style="--d:2;">
+                <div class="cover-art-card" data-tilt>
+                  <span class="cover-card-seal">★ TỔ 4 • NINH BÌNH</span>
+                  <img src="assets/cover-card-to-4.jpg" alt="Tổ 4 - Ẩm thực và Sản vật Địa phương Ninh Bình" onerror="applyArtFallback(this, 'trangan')" />
+                  <div class="cover-card-caption">
+                    <div class="cover-card-kicker">Sản phẩm của Tổ 4</div>
+                    <div class="cover-card-heading">Ẩm thực và Sản vật<br />Địa phương Ninh Bình</div>
+                    <div class="cover-card-meta">Cố đô Hoa Lư • Tràng An • Kim Sơn</div>
+                  </div>
+                </div>
               </div>
-              <div class="hero-badge-card">
-                <div class="hero-badge-num">1.001 OCOP</div>
-                <div class="hero-badge-desc">Hơn một nghìn đặc sản đạt chuẩn từ 3 sao trở lên, đưa ẩm thực đất Cố đô vươn tầm quốc gia.</div>
-              </div>
-            </div>
-            <div class="stagger" style="--d:4;display:flex;align-items:center;gap:18px;">
-              <button class="btn-hero" id="btnStartJourney" type="button">
-                Bắt đầu hành trình
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </button>
-              <span style="font-size:12.5px;color:rgba(233,200,155,0.8);letter-spacing:0.04em;">
-                16 Slide điện ảnh • Sản phẩm của Tổ 4 • Phím ← →, P, M
-              </span>
             </div>
           </div>
         </section>
 
-        <!-- ==================== SLIDE 2: HERITAGE INTRO ==================== -->
-        <section class="slide theme-jade" data-slide="2" data-chapter="intro">
+        <!-- ==================== SLIDE 2: DOI NGU THANH VIEN TO 4 ==================== -->
+        <section class="slide theme-lantern" data-slide="2" data-chapter="intro">
+          <div class="slide-bg">
+            <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.18;">
+              <circle cx="640" cy="360" r="340" stroke="#D4A373" stroke-width="0.9" />
+              <circle cx="640" cy="360" r="250" stroke="#F4E1B0" stroke-width="0.7" stroke-dasharray="4 8" />
+            </svg>
+          </div>
+          <div class="slide-inner" style="padding:32px 54px 28px;">
+            <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:18px;">
+              <div>
+                <div class="eyebrow stagger" style="--d:0;color:#F4E1B0;margin-bottom:5px;">
+                  <span class="eyebrow-line"></span>Giới thiệu Đội ngũ • Sản phẩm của Tổ 4
+                </div>
+                <h2 class="slide-title stagger" style="--d:1;font-size:33px;color:#FFFBF4;margin-bottom:0;">
+                  12 Thành viên Tổ 4 — Đội ngũ Thực hiện
+                </h2>
+              </div>
+              <span class="stagger" style="--d:1;padding:6px 14px;border-radius:999px;background:rgba(212,163,115,0.16);border:1px solid rgba(244,225,176,0.38);color:#F4E1B0;font-size:12px;font-weight:700;letter-spacing:0.06em;">
+                SẢN PHẨM CỦA TỔ 4
+              </span>
+            </div>
+
+            <div class="team-grid stagger" style="--d:2;">
+              <article class="member-card featured">
+                <div class="member-top"><span class="member-role">★ Nhóm trưởng</span><span class="member-idx">01</span></div>
+                <div class="member-name">Đinh Thùy Linh</div>
+                <div class="member-task">Lên dàn ý chung, đôn đốc tiến độ, kiểm duyệt nội dung và rà soát bản trình chiếu cuối cùng.</div>
+              </article>
+              <article class="member-card">
+                <div class="member-top"><span class="member-role">Nội dung 1</span><span class="member-idx">02</span></div>
+                <div class="member-name">Bùi Lan</div>
+                <div class="member-task">Mở đầu &amp; Khái quát: Giá trị văn hóa phi vật thể của ẩm thực Ninh Bình.</div>
+              </article>
+              <article class="member-card">
+                <div class="member-top"><span class="member-role">Nội dung 2</span><span class="member-idx">03</span></div>
+                <div class="member-name">Gia Như</div>
+                <div class="member-task">Ẩm thực đặc trưng (P1): Cơm cháy &amp; Thịt dê núi Ninh Bình.</div>
+              </article>
+              <article class="member-card">
+                <div class="member-top"><span class="member-role">Nội dung 3</span><span class="member-idx">04</span></div>
+                <div class="member-name">Ha Phuong</div>
+                <div class="member-task">Ẩm thực đặc trưng (P2): Gỏi cá nhệch Kim Sơn &amp; Ốc núi Tam Điệp.</div>
+              </article>
+
+              <article class="member-card">
+                <div class="member-top"><span class="member-role">Nội dung 4</span><span class="member-idx">05</span></div>
+                <div class="member-name">Ước Bá Đinh</div>
+                <div class="member-task">Ẩm thực dân dã: Bún mọc Kim Sơn, Xôi trứng kiến Nho Quan, Bánh trôi Ninh Bình.</div>
+              </article>
+              <article class="member-card">
+                <div class="member-top"><span class="member-role">Nội dung 5</span><span class="member-idx">06</span></div>
+                <div class="member-name">Nguyễn Thiên</div>
+                <div class="member-task">Sản vật địa phương (P1): Mắm tép Gia Viễn &amp; Rượu Kim Sơn.</div>
+              </article>
+              <article class="member-card">
+                <div class="member-top"><span class="member-role">Nội dung 6</span><span class="member-idx">07</span></div>
+                <div class="member-name">Nguyễn Vĩnh</div>
+                <div class="member-task">Sản vật địa phương (P2): Nem Yên Mạc, Dứa Đồng Giao &amp; Mật ong rừng Cúc Phương.</div>
+              </article>
+              <article class="member-card">
+                <div class="member-top"><span class="member-role">Nội dung 7</span><span class="member-idx">08</span></div>
+                <div class="member-name">Phạm Đăng Dương</div>
+                <div class="member-task">Giá trị &amp; Bảo tồn: Ý nghĩa du lịch Ninh Bình và giải pháp giữ gìn nghề truyền thống.</div>
+              </article>
+
+              <article class="member-card">
+                <div class="member-top"><span class="member-role">Nội dung 8</span><span class="member-idx">09</span></div>
+                <div class="member-name">Trth Huyền</div>
+                <div class="member-task">Văn hóa thưởng thức &amp; Tổng kết: Nét tinh tế trong ẩm thực Tràng An – Ninh Bình và phần kết bài.</div>
+              </article>
+              <article class="member-card">
+                <div class="member-top"><span class="member-role">Tư liệu (P1)</span><span class="member-idx">10</span></div>
+                <div class="member-name">Phùng Thị Như Quỳnh</div>
+                <div class="member-task">Tìm hình ảnh chất lượng cao, video ngắn về các món ăn đặc sản Ninh Bình.</div>
+              </article>
+              <article class="member-card">
+                <div class="member-top"><span class="member-role">Tư liệu (P2)</span><span class="member-idx">11</span></div>
+                <div class="member-name">Vũ Đức Vương</div>
+                <div class="member-task">Tìm hình ảnh chất lượng cao, video ngắn về làng nghề &amp; sản vật địa phương.</div>
+              </article>
+              <article class="member-card featured">
+                <div class="member-top"><span class="member-role">✦ Thiết kế Slide</span><span class="member-idx">12</span></div>
+                <div class="member-name">Nguyễn Anh Trung</div>
+                <div class="member-task">Tổng hợp nội dung &amp; hình ảnh, thiết kế hoàn chỉnh bài thuyết trình, bố cục và hiệu ứng tương tác.</div>
+              </article>
+            </div>
+
+            <div class="team-footer-bar stagger" style="--d:3;">
+              <div style="font-size:13px;color:rgba(244,225,176,0.9);">
+                <strong>Sản phẩm của Tổ 4</strong> • Di sản Văn hóa Phi vật thể Ninh Bình: Tinh hoa Ẩm thực &amp; Sản vật Địa phương
+              </div>
+              <div style="display:flex;align-items:center;gap:10px;">
+                <button class="btn-secret btn-secret-gold" id="btnTeamNext" type="button" style="padding:8px 18px;font-size:12.8px;">
+                  Khám phá nội dung chính →
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 3: HERITAGE INTRO ==================== -->
+        <section class="slide theme-jade" data-slide="3" data-chapter="intro">
           <div class="slide-bg">
             <img class="bg-photo" referrerpolicy="no-referrer"
               src="https://english.bvhttdl.gov.vn/userfiles/image/2015/4t.jpg"
@@ -1614,8 +1909,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 3: INTERACTIVE 3-ZONE MAP ==================== -->
-        <section class="slide theme-paper" data-slide="3" data-chapter="intro">
+        <!-- ==================== SLIDE 4: INTERACTIVE 3-ZONE MAP ==================== -->
+        <section class="slide theme-paper" data-slide="4" data-chapter="intro">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.24;">
               <path d="M-40 160 C180 110 340 240 590 190 C840 140 1040 60 1320 130" stroke="#A68A64" stroke-width="1.2" />
@@ -1714,8 +2009,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 4: CH I - DE NUI HOA LU ==================== -->
-        <section class="slide theme-hoalu" data-slide="4" data-chapter="ch1">
+        <!-- ==================== SLIDE 5: CH I - DE NUI HOA LU ==================== -->
+        <section class="slide theme-hoalu" data-slide="5" data-chapter="ch1">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.11;">
               <g transform="translate(1120, 600)">
@@ -1777,8 +2072,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 5: DE TAI CHANH ==================== -->
-        <section class="slide theme-hoalu" data-slide="5" data-chapter="ch1">
+        <!-- ==================== SLIDE 6: DE TAI CHANH ==================== -->
+        <section class="slide theme-hoalu" data-slide="6" data-chapter="ch1">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.09;">
               <circle cx="150" cy="110" r="180" stroke="#7F4F24" stroke-width="1.5" />
@@ -1849,8 +2144,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 6: COM CHAY NINH BINH ==================== -->
-        <section class="slide theme-hoalu" data-slide="6" data-chapter="ch1">
+        <!-- ==================== SLIDE 7: COM CHAY NINH BINH ==================== -->
+        <section class="slide theme-hoalu" data-slide="7" data-chapter="ch1">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.1;">
               <rect x="44" y="44" width="1192" height="632" rx="18" stroke="#7F4F24" stroke-width="1" stroke-dasharray="10 8" />
@@ -1909,8 +2204,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 7: CH II - NEM CHUA YEN MAC ==================== -->
-        <section class="slide theme-village" data-slide="7" data-chapter="ch2">
+        <!-- ==================== SLIDE 8: CH II - NEM CHUA YEN MAC ==================== -->
+        <section class="slide theme-village" data-slide="8" data-chapter="ch2">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.12;">
               <path d="M1040 40 C1140 120 1220 220 1240 360 C1100 320 1000 220 960 90 Z" stroke="#2D6A4F" stroke-width="1.5" />
@@ -1963,8 +2258,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 8: MAM TEP GIA VIEN ==================== -->
-        <section class="slide theme-village" data-slide="8" data-chapter="ch2">
+        <!-- ==================== SLIDE 9: MAM TEP GIA VIEN ==================== -->
+        <section class="slide theme-village" data-slide="9" data-chapter="ch2">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.11;">
               <path d="M0 620 C240 560 440 670 700 610 C940 555 1120 640 1280 590" stroke="#9B2226" stroke-width="1.6" />
@@ -2016,8 +2311,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 9: MIEN LUON & BANH TROI ==================== -->
-        <section class="slide theme-village" data-slide="9" data-chapter="ch2">
+        <!-- ==================== SLIDE 10: MIEN LUON & BANH TROI ==================== -->
+        <section class="slide theme-village" data-slide="10" data-chapter="ch2">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.09;">
               <circle cx="640" cy="360" r="300" stroke="#9B2226" stroke-width="1" stroke-dasharray="8 8" />
@@ -2082,8 +2377,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 10: CH III - OC NUI TAM DIEP ==================== -->
-        <section class="slide theme-forest" data-slide="10" data-chapter="ch3">
+        <!-- ==================== SLIDE 11: CH III - OC NUI TAM DIEP ==================== -->
+        <section class="slide theme-forest" data-slide="11" data-chapter="ch3">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.18;">
               <polygon points="820,0 1120,0 760,720 560,720" fill="url(#sunGrad10)" opacity="0.28" />
@@ -2142,8 +2437,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 11: XOI TRUNG KIEN & CA KHO GAO ==================== -->
-        <section class="slide theme-forest" data-slide="11" data-chapter="ch3">
+        <!-- ==================== SLIDE 12: XOI TRUNG KIEN & CA KHO GAO ==================== -->
+        <section class="slide theme-forest" data-slide="12" data-chapter="ch3">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.14;">
               <path d="M0 688 L40 668 L80 688 L120 668 L160 688 L200 668 L240 688 L280 668 L320 688 L360 668 L400 688 L440 668 L480 688 L520 668 L560 688 L600 668 L640 688 L680 668 L720 688 L760 668 L800 688 L840 668 L880 688 L920 668 L960 688 L1000 668 L1040 688 L1080 668 L1120 688 L1160 668 L1200 688 L1240 668 L1280 688"
@@ -2209,8 +2504,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 12: RUOU CAN NHO QUAN ==================== -->
-        <section class="slide theme-forest" data-slide="12" data-chapter="ch3">
+        <!-- ==================== SLIDE 13: RUOU CAN NHO QUAN ==================== -->
+        <section class="slide theme-forest" data-slide="13" data-chapter="ch3">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.16;">
               <circle cx="1090" cy="150" r="190" stroke="#D4A373" stroke-width="1" />
@@ -2264,8 +2559,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 13: CH IV - KIM SON COASTAL ==================== -->
-        <section class="slide theme-coastal" data-slide="13" data-chapter="ch4">
+        <!-- ==================== SLIDE 14: CH IV - KIM SON COASTAL ==================== -->
+        <section class="slide theme-coastal" data-slide="14" data-chapter="ch4">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.16;">
               <path d="M0 610 Q80 580 160 610 T320 610 T480 610 T640 610 T800 610 T960 610 T1120 610 T1280 610" stroke="#E9DFD3" stroke-width="1.5" />
@@ -2338,8 +2633,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 14: CONSERVATION & OCOP ==================== -->
-        <section class="slide theme-lantern" data-slide="14" data-chapter="outro">
+        <!-- ==================== SLIDE 15: CONSERVATION & OCOP ==================== -->
+        <section class="slide theme-lantern" data-slide="15" data-chapter="outro">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.15;">
               <circle cx="640" cy="340" r="340" stroke="#D4A373" stroke-width="0.9" />
@@ -2397,8 +2692,8 @@
           </div>
         </section>
 
-        <!-- ==================== SLIDE 15: CLOSING ==================== -->
-        <section class="slide theme-lantern" data-slide="15" data-chapter="outro">
+        <!-- ==================== SLIDE 16: CLOSING ==================== -->
+        <section class="slide theme-lantern" data-slide="16" data-chapter="outro">
           <div class="slide-bg">
             <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.22;">
               <circle cx="640" cy="350" r="300" stroke="#D4A373" stroke-width="1" />
@@ -2431,116 +2726,15 @@
               Trân trọng cảm ơn quý vị đã đồng hành cùng hành trình khám phá Di sản Văn hóa Phi vật thể Ẩm thực Ninh Bình — <strong style="color:#F4E1B0;">Sản phẩm của Tổ 4</strong>.
             </p>
             <div class="stagger" style="--d:4;display:flex;align-items:center;gap:14px;">
-              <button class="btn-hero" id="btnToTeam4" type="button">
-                ✦ Vinh danh Thành viên Tổ 4 →
-              </button>
-              <button class="btn-secret btn-secret-gold" id="btnReplay" type="button" style="padding:13px 22px;font-size:14px;background:rgba(255,255,255,0.08);color:#F4E1B0;border:1px solid rgba(212,163,115,0.45);box-shadow:none;">
+              <button class="btn-hero" id="btnReplay" type="button">
                 ↺ Xem lại từ đầu
+              </button>
+              <button class="btn-secret btn-secret-gold" id="btnToTeam4" type="button" style="padding:13px 22px;font-size:14px;background:rgba(255,255,255,0.08);color:#F4E1B0;border:1px solid rgba(212,163,115,0.45);box-shadow:none;">
+                ✦ Xem Đội ngũ Tổ 4
               </button>
               <button class="btn-secret btn-secret-gold" id="btnOpenOverviewEnd" type="button" style="padding:13px 22px;font-size:14px;background:rgba(255,255,255,0.08);color:#F4E1B0;border:1px solid rgba(212,163,115,0.45);box-shadow:none;">
                 Mục lục 16 Slide
               </button>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SLIDE 16: VINH DANH THANH VIEN TO 4 ==================== -->
-        <section class="slide theme-lantern" data-slide="16" data-chapter="outro">
-          <div class="slide-bg">
-            <svg viewBox="0 0 1280 720" fill="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.18;">
-              <circle cx="640" cy="360" r="340" stroke="#D4A373" stroke-width="0.9" />
-              <circle cx="640" cy="360" r="250" stroke="#F4E1B0" stroke-width="0.7" stroke-dasharray="4 8" />
-            </svg>
-          </div>
-          <div class="slide-inner" style="padding:32px 54px 28px;">
-            <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:18px;">
-              <div>
-                <div class="eyebrow stagger" style="--d:0;color:#F4E1B0;margin-bottom:5px;">
-                  <span class="eyebrow-line"></span>Sản phẩm của Tổ 4 • Vinh danh Đội ngũ Thực hiện
-                </div>
-                <h2 class="slide-title stagger" style="--d:1;font-size:33px;color:#FFFBF4;margin-bottom:0;">
-                  12 Thành viên Tổ 4 — Đồng hành Kiến tạo Di sản
-                </h2>
-              </div>
-              <span class="stagger" style="--d:1;padding:6px 14px;border-radius:999px;background:rgba(212,163,115,0.16);border:1px solid rgba(244,225,176,0.38);color:#F4E1B0;font-size:12px;font-weight:700;letter-spacing:0.06em;">
-                SẢN PHẨM CỦA TỔ 4
-              </span>
-            </div>
-
-            <div class="team-grid stagger" style="--d:2;">
-              <article class="member-card featured">
-                <div class="member-top"><span class="member-role">★ Nhóm trưởng</span><span class="member-idx">01</span></div>
-                <div class="member-name">Đinh Thùy Linh</div>
-                <div class="member-task">Lên dàn ý chung, đôn đốc tiến độ, kiểm duyệt nội dung và rà soát bản trình chiếu cuối cùng.</div>
-              </article>
-              <article class="member-card">
-                <div class="member-top"><span class="member-role">Nội dung 1</span><span class="member-idx">02</span></div>
-                <div class="member-name">Bùi Lan</div>
-                <div class="member-task">Mở đầu &amp; Khái quát: Giá trị văn hóa phi vật thể của ẩm thực Ninh Bình.</div>
-              </article>
-              <article class="member-card">
-                <div class="member-top"><span class="member-role">Nội dung 2</span><span class="member-idx">03</span></div>
-                <div class="member-name">Gia Như</div>
-                <div class="member-task">Ẩm thực đặc trưng (P1): Cơm cháy &amp; Thịt dê núi Ninh Bình.</div>
-              </article>
-              <article class="member-card">
-                <div class="member-top"><span class="member-role">Nội dung 3</span><span class="member-idx">04</span></div>
-                <div class="member-name">Ha Phuong</div>
-                <div class="member-task">Ẩm thực đặc trưng (P2): Gỏi cá nhệch Kim Sơn &amp; Ốc núi Tam Điệp.</div>
-              </article>
-
-              <article class="member-card">
-                <div class="member-top"><span class="member-role">Nội dung 4</span><span class="member-idx">05</span></div>
-                <div class="member-name">Ước Bá Đinh</div>
-                <div class="member-task">Ẩm thực dân dã: Bún mọc Kim Sơn, Xôi trứng kiến Nho Quan, Bánh trôi Ninh Bình.</div>
-              </article>
-              <article class="member-card">
-                <div class="member-top"><span class="member-role">Nội dung 5</span><span class="member-idx">06</span></div>
-                <div class="member-name">Nguyễn Thiên</div>
-                <div class="member-task">Sản vật địa phương (P1): Mắm tép Gia Viễn &amp; Rượu Kim Sơn.</div>
-              </article>
-              <article class="member-card">
-                <div class="member-top"><span class="member-role">Nội dung 6</span><span class="member-idx">07</span></div>
-                <div class="member-name">Nguyễn Vĩnh</div>
-                <div class="member-task">Sản vật địa phương (P2): Nem Yên Mạc, Dứa Đồng Giao &amp; Mật ong rừng Cúc Phương.</div>
-              </article>
-              <article class="member-card">
-                <div class="member-top"><span class="member-role">Nội dung 7</span><span class="member-idx">08</span></div>
-                <div class="member-name">Phạm Đăng Dương</div>
-                <div class="member-task">Giá trị &amp; Bảo tồn: Ý nghĩa du lịch Ninh Bình và giải pháp giữ gìn nghề truyền thống.</div>
-              </article>
-
-              <article class="member-card">
-                <div class="member-top"><span class="member-role">Nội dung 8</span><span class="member-idx">09</span></div>
-                <div class="member-name">Trth Huyền</div>
-                <div class="member-task">Văn hóa thưởng thức &amp; Tổng kết: Nét tinh tế trong ẩm thực Tràng An – Ninh Bình và phần kết bài.</div>
-              </article>
-              <article class="member-card">
-                <div class="member-top"><span class="member-role">Tư liệu (P1)</span><span class="member-idx">10</span></div>
-                <div class="member-name">Phùng Thị Như Quỳnh</div>
-                <div class="member-task">Tìm hình ảnh chất lượng cao, video ngắn về các món ăn đặc sản Ninh Bình.</div>
-              </article>
-              <article class="member-card">
-                <div class="member-top"><span class="member-role">Tư liệu (P2)</span><span class="member-idx">11</span></div>
-                <div class="member-name">Vũ Đức Vương</div>
-                <div class="member-task">Tìm hình ảnh chất lượng cao, video ngắn về làng nghề &amp; sản vật địa phương.</div>
-              </article>
-              <article class="member-card featured">
-                <div class="member-top"><span class="member-role">✦ Thiết kế Slide</span><span class="member-idx">12</span></div>
-                <div class="member-name">Nguyễn Anh Trung</div>
-                <div class="member-task">Tổng hợp nội dung &amp; hình ảnh, thiết kế hoàn chỉnh bài thuyết trình, bố cục và hiệu ứng tương tác.</div>
-              </article>
-            </div>
-
-            <div class="team-footer-bar stagger" style="--d:3;">
-              <div style="font-size:13px;color:rgba(244,225,176,0.9);">
-                <strong>Sản phẩm của Tổ 4</strong> • Di sản Văn hóa Phi vật thể Ninh Bình: Tinh hoa Ẩm thực &amp; Sản vật Địa phương
-              </div>
-              <div style="display:flex;align-items:center;gap:10px;">
-                <button class="btn-secret btn-secret-gold" id="btnReplayTeam" type="button" style="padding:8px 18px;font-size:12.8px;">
-                  ↺ Xem lại từ đầu
-                </button>
-              </div>
             </div>
           </div>
         </section>
@@ -2552,12 +2746,12 @@
   <!-- Bottom Control Dock -->
   <nav class="control-dock" aria-label="Điều khiển bài thuyết trình">
     <div class="chapter-nav" id="chapterNav">
-      <button class="chap-btn active" data-goto="1" data-ch="intro" type="button">Mở đầu (1–3)</button>
-      <button class="chap-btn" data-goto="4" data-ch="ch1" type="button">I. Cố đô (4–6)</button>
-      <button class="chap-btn" data-goto="7" data-ch="ch2" type="button">II. Lên men (7–9)</button>
-      <button class="chap-btn" data-goto="10" data-ch="ch3" type="button">III. Đại ngàn (10–12)</button>
-      <button class="chap-btn" data-goto="13" data-ch="ch4" type="button">IV. Kim Sơn (13)</button>
-      <button class="chap-btn" data-goto="14" data-ch="outro" type="button">Bảo tồn &amp; Tổ 4 (14–16)</button>
+      <button class="chap-btn active" data-goto="1" data-ch="intro" type="button">Mở đầu &amp; Tổ 4 (1–4)</button>
+      <button class="chap-btn" data-goto="5" data-ch="ch1" type="button">I. Cố đô (5–7)</button>
+      <button class="chap-btn" data-goto="8" data-ch="ch2" type="button">II. Lên men (8–10)</button>
+      <button class="chap-btn" data-goto="11" data-ch="ch3" type="button">III. Đại ngàn (11–13)</button>
+      <button class="chap-btn" data-goto="14" data-ch="ch4" type="button">IV. Kim Sơn (14)</button>
+      <button class="chap-btn" data-goto="15" data-ch="outro" type="button">Bảo tồn &amp; Kết (15–16)</button>
     </div>
     <div class="dock-actions">
       <button class="icon-btn" id="btnPrev" type="button" title="Slide trước (←)" aria-label="Slide trước">
@@ -2841,7 +3035,7 @@
         desc: 'Địa hình karst trùng điệp xen hang động và rừng nguyên sinh Cúc Phương tạo hệ sinh thái dược liệu quý. Đây là cái nôi của nghề chăn thả dê núi tự nhiên, khai thác ốc núi theo mùa mưa và văn hóa rượu cần bản Mường.',
         tags: ['Thịt dê núi Hoa Lư', 'Ốc núi Tam Điệp', 'Xôi trứng kiến', 'Cá kho quả gáo', 'Rượu cần Nho Quan', 'Dứa Đồng Giao', 'Trà hoa vàng Cúc Phương'],
         foot: 'Vị giác: Thảo mộc rừng đá vôi, săn ngọt, đậm hương đại ngàn',
-        gotoSlide: 4
+        gotoSlide: 5
       },
       delta: {
         badge: 'Đồng bằng chiêm trũng (~101 nghìn ha; 71,1% • ~90% dân số)',
@@ -2851,7 +3045,7 @@
         desc: 'Vùng đồng trũng thấp (0,9–1,2 m) bồi tụ bởi sông Đáy, sông Hoàng Long và đầm Vân Long giàu lúa nếp thơm, tép đồng, lươn cốm. Người dân phát triển đỉnh cao tri thức lên men chum sành, gói lá tự nhiên và ẩm thực dân dã tinh tế.',
         tags: ['Cơm cháy Hoa Lư', 'Nem chua Yên Mạc', 'Mắm tép Gia Viễn', 'Miến lươn Ninh Bình', 'Bánh trôi đường mật', 'Cá rô Tổng Trường'],
         foot: 'Vị giác: Lên men đậm đà, dân dã mà thanh tao',
-        gotoSlide: 7
+        gotoSlide: 8
       },
       coast: {
         badge: 'Ven biển bồi tụ (>15 km bờ biển • ~6.000 ha; 4,2%)',
@@ -2861,7 +3055,7 @@
         desc: 'Dải đất mở cõi cửa Đáy từ năm 1829 gắn với Doanh điền sứ Nguyễn Công Trứ, hội tụ các làng rượu truyền thống Lai Thành, Phát Diệm, Hòa Lạc, Ứng Luật và vùng nước lợ cửa sông giàu cá nhệch đặc sản.',
         tags: ['Gỏi cá nhệch Kim Sơn', 'Nước chấm “Chẻo”', 'Rượu nếp Kim Sơn', 'Nem chạo Kim Sơn'],
         foot: 'Vị giác: Bùi béo nước chấm chẻo, men 36 vị thuốc bắc nồng ấm',
-        gotoSlide: 13
+        gotoSlide: 14
       }
     };
 
@@ -2929,41 +3123,41 @@
     };
 
     const SPEAKER_NOTES = [
-      'Slide 1 (1 phút): Nhấn giọng chậm ở câu đề từ để mở không gian văn hóa – địa lý trước khi giới thiệu 3 chỉ dấu: 1.000+ năm Cố đô Hoa Lư, 3 miền sinh thái và 1.001 sản phẩm OCOP. Nhấn "Bắt đầu hành trình" (hoặc bật Auto-Play / Âm thanh ở thanh dưới).',
-      'Slide 2 (1,5 phút): Dẫn dắt logic: địa thế hiểm yếu từng bảo vệ Kinh đô Hoa Lư (968–1010) và Quần thể Tràng An UNESCO (6.226 ha vùng lõi) nay là "tủ thuốc sinh thái" nuôi dưỡng sản vật. Dừng nhịp 2 giây ở 2 mốc chuẩn: Cơm cháy (01/08/2012) và Chỉ dẫn địa lý thịt dê số 00067 (04/07/2018).',
-      'Slide 3 (2 phút): Click lần lượt 3 vùng trên bản đồ theo trục Tây Bắc → Trung tâm → Đông Nam để thấy độ cao giảm dần từ núi đá (>200 m, 24%) xuống đồng trũng (0,9–1,2 m, 71,1% diện tích, ~90% dân số) rồi ra bãi bồi Kim Sơn (>15 km bờ biển, 4,2%).',
-      'Slide 4 (1,5 phút): Mở Chương I (hiệu ứng màn mực & ánh kim). Nhấn mạnh cụm từ "ăn sang" (dê leo vách đá ăn bách bộ, ô rô, mã đề, cúc tần, đinh lăng núi), lứa 8–12 tháng và 3 chỉ số cảm quan Thớ – Hương – Bì. Mở modal Bí quyết dân gian để kể kỹ thuật thui rơm nếp khô.',
-      'Slide 5 (1,5 phút): Dựng nhịp tương phản Âm – Dương: Nóng (dê, gừng, sả, vừng) ↔ Mát/Chát/Chua (6+ loại lá rừng, cốt chanh) ↔ Trung tâm (tương Bần Yên Nhân gừng tươi). Click lật thẻ tương tác trên slide và nhắc mẹo không uống trà đặc ngay sau khi ăn thịt dê.',
-      'Slide 6 (1,5 phút): Kể giai thoại cuối TK XIX của ông Đinh Hoàng Thăng (dùng từ "tương truyền" để chuẩn xác lịch sử). Nhấn mạnh trải nghiệm đa giác quan: vàng rơm ~0,5 cm, chiên ~180°C và tiếng "xèo xèo" khi rưới sốt dê tim cật.',
-      'Slide 7 (1,5 phút): Chuyển sang Chương II. Kể câu chuyện cụ Phạm Thị Thư (con gái Thượng thư Phạm Thận Duật) và cụ Phạm Xủy đưa nem cung đình Huế về phố Cầu Bút, Yên Mạc. Nhấn điểm khác biệt: nem giữ nguyên thớ thịt nạc mông dài, gói 2 lớp lá ổi – lá chuối.',
-      'Slide 8 (1,5 phút): Gợi hình ảnh vùng chiêm trũng sông Đáy, Hoàng Long, đầm Vân Long với con tép riu nước ngọt. Chia sẻ tỷ lệ dân gian 1 kg tép : ~150 g muối : 200 g thính gạo nếp rang và lý do không pha rượu nếu ủ chum sành 6–12 tháng.',
-      'Slide 9 (1,5 phút): Khép lại Chương II bằng cặp đôi mặn – ngọt dân dã: bát miến lươn cốm nóng hổi kèm hoa chuối và chén bánh trôi đường mật thoảng hương kép lá cúc mốc – hoa bưởi. Có thể hỏi khán giả đã từng thử vị lá cúc mốc chưa.',
-      'Slide 10 (1,5 phút): Chuyển sang Chương III (đại ngàn Nho Quan – Tam Điệp). Nhấn mạnh tính hiếm theo mùa mưa tháng 4–8 của ốc núi ăn lá thuốc rừng và thông điệp thưởng thức có trách nhiệm, chừa ốc non bảo vệ hệ sinh thái đá vôi.',
-      'Slide 11 (1,5 phút): Phác họa mùa hoa xoan tháng 2 âm lịch nơi bản Mường với xôi trứng kiến rang khô rưới mỡ gà hành phi. Giải thích vui về "quả gáo" mọc ven suối (không phải gáo múc nước) để tạo tương tác thú vị.',
-      'Slide 12 (1,5 phút): Dẫn dắt bằng hình ảnh vòng tròn cộng đồng quanh ché rượu cần không chưng cất lửa, ủ men lá rừng (vỏ mun, lá ổi, gừng, riềng) tối thiểu 3 tháng và nghi thức chờ 10–15 phút đón nước đầu ngọt đậm.',
-      'Slide 13 (2 phút): Chuyển sang Chương IV (vùng mở cõi Nguyễn Công Trứ 1829). Lý giải cặp đôi vùng biển theo nguyên lý âm dương: gỏi cá nhệch tươi tính hàn cuốn phễu lá sung chấm "chẻo" xương cá sóng đôi chén rượu nếp Lai Thành men 36 vị thuốc bắc 40–45°.',
-      'Slide 14 (2 phút): Trình bày bức tranh OCOP 2026 xác thực: 1.001 sản phẩm ≥ 3 sao (gần 6% cả nước: 7 SP 5 sao quốc gia, 155 SP 4 sao, 839 SP 3 sao), 36/171 làng nghề tham gia; KH 231/KH-UBND hướng tới 100% mã QR, ≥70% kênh bán hiện đại; toàn tỉnh đón >24,2 triệu khách (>3,3 triệu khách quốc tế, +48,56%) và Liên hoan Ẩm thực 2026 hạn chế nhựa dùng một lần.',
-      'Slide 15 (1 phút): Giảm nhịp nói, nghỉ 1,5 giây để khán giả cảm nhận hiệu ứng chuyển cảnh hòa tan ánh đèn lồng & hạt bụi vàng. Chốt lại 3 trụ thông điệp: Gìn giữ bằng chất lượng – Lan tỏa bằng công nghệ xanh – Tiếp nối bằng con người.',
-      'Slide 16 (30 giây): Vinh danh 12 thành viên Tổ 4 đã chung tay thực hiện sản phẩm — từ Nhóm trưởng Đinh Thùy Linh, 8 thành viên biên tập nội dung, 2 thành viên tư liệu đến Thiết kế Slide Nguyễn Anh Trung. Gửi lời cảm ơn và chào kết.'
+      'Slide 1 (1 phút): Nhấn giọng chậm ở câu đề từ để mở không gian văn hóa – địa lý trước khi giới thiệu 3 chỉ dấu: 1.000+ năm Cố đô Hoa Lư, 3 miền sinh thái và 1.001 sản phẩm OCOP. Nhấn "Bắt đầu hành trình" để sang Slide 2 giới thiệu thành viên Tổ 4.',
+      'Slide 2 (30 giây): Giới thiệu 12 thành viên Tổ 4 đã chung tay thực hiện sản phẩm — từ Nhóm trưởng Đinh Thùy Linh, 8 thành viên biên tập nội dung, 2 thành viên tư liệu đến Thiết kế Slide Nguyễn Anh Trung — trước khi bước vào nội dung chính.',
+      'Slide 3 (1,5 phút): Dẫn dắt logic: địa thế hiểm yếu từng bảo vệ Kinh đô Hoa Lư (968–1010) và Quần thể Tràng An UNESCO (6.226 ha vùng lõi) nay là "tủ thuốc sinh thái" nuôi dưỡng sản vật. Dừng nhịp 2 giây ở 2 mốc chuẩn: Cơm cháy (01/08/2012) và Chỉ dẫn địa lý thịt dê số 00067 (04/07/2018).',
+      'Slide 4 (2 phút): Click lần lượt 3 vùng trên bản đồ theo trục Tây Bắc → Trung tâm → Đông Nam để thấy độ cao giảm dần từ núi đá (>200 m, 24%) xuống đồng trũng (0,9–1,2 m, 71,1% diện tích, ~90% dân số) rồi ra bãi bồi Kim Sơn (>15 km bờ biển, 4,2%).',
+      'Slide 5 (1,5 phút): Mở Chương I (hiệu ứng màn mực & ánh kim). Nhấn mạnh cụm từ "ăn sang" (dê leo vách đá ăn bách bộ, ô rô, mã đề, cúc tần, đinh lăng núi), lứa 8–12 tháng và 3 chỉ số cảm quan Thớ – Hương – Bì. Mở modal Bí quyết dân gian để kể kỹ thuật thui rơm nếp khô.',
+      'Slide 6 (1,5 phút): Dựng nhịp tương phản Âm – Dương: Nóng (dê, gừng, sả, vừng) ↔ Mát/Chát/Chua (6+ loại lá rừng, cốt chanh) ↔ Trung tâm (tương Bần Yên Nhân gừng tươi). Click lật thẻ tương tác trên slide và nhắc mẹo không uống trà đặc ngay sau khi ăn thịt dê.',
+      'Slide 7 (1,5 phút): Kể giai thoại cuối TK XIX của ông Đinh Hoàng Thăng (dùng từ "tương truyền" để chuẩn xác lịch sử). Nhấn mạnh trải nghiệm đa giác quan: vàng rơm ~0,5 cm, chiên ~180°C và tiếng "xèo xèo" khi rưới sốt dê tim cật.',
+      'Slide 8 (1,5 phút): Chuyển sang Chương II. Kể câu chuyện cụ Phạm Thị Thư (con gái Thượng thư Phạm Thận Duật) và cụ Phạm Xủy đưa nem cung đình Huế về phố Cầu Bút, Yên Mạc. Nhấn điểm khác biệt: nem giữ nguyên thớ thịt nạc mông dài, gói 2 lớp lá ổi – lá chuối.',
+      'Slide 9 (1,5 phút): Gợi hình ảnh vùng chiêm trũng sông Đáy, Hoàng Long, đầm Vân Long với con tép riu nước ngọt. Chia sẻ tỷ lệ dân gian 1 kg tép : ~150 g muối : 200 g thính gạo nếp rang và lý do không pha rượu nếu ủ chum sành 6–12 tháng.',
+      'Slide 10 (1,5 phút): Khép lại Chương II bằng cặp đôi mặn – ngọt dân dã: bát miến lươn cốm nóng hổi kèm hoa chuối và chén bánh trôi đường mật thoảng hương kép lá cúc mốc – hoa bưởi. Có thể hỏi khán giả đã từng thử vị lá cúc mốc chưa.',
+      'Slide 11 (1,5 phút): Chuyển sang Chương III (đại ngàn Nho Quan – Tam Điệp). Nhấn mạnh tính hiếm theo mùa mưa tháng 4–8 của ốc núi ăn lá thuốc rừng và thông điệp thưởng thức có trách nhiệm, chừa ốc non bảo vệ hệ sinh thái đá vôi.',
+      'Slide 12 (1,5 phút): Phác họa mùa hoa xoan tháng 2 âm lịch nơi bản Mường với xôi trứng kiến rang khô rưới mỡ gà hành phi. Giải thích vui về "quả gáo" mọc ven suối (không phải gáo múc nước) để tạo tương tác thú vị.',
+      'Slide 13 (1,5 phút): Dẫn dắt bằng hình ảnh vòng tròn cộng đồng quanh ché rượu cần không chưng cất lửa, ủ men lá rừng (vỏ mun, lá ổi, gừng, riềng) tối thiểu 3 tháng và nghi thức chờ 10–15 phút đón nước đầu ngọt đậm.',
+      'Slide 14 (2 phút): Chuyển sang Chương IV (vùng mở cõi Nguyễn Công Trứ 1829). Lý giải cặp đôi vùng biển theo nguyên lý âm dương: gỏi cá nhệch tươi tính hàn cuốn phễu lá sung chấm "chẻo" xương cá sóng đôi chén rượu nếp Lai Thành men 36 vị thuốc bắc 40–45°.',
+      'Slide 15 (2 phút): Trình bày bức tranh OCOP 2026 xác thực: 1.001 sản phẩm ≥ 3 sao (gần 6% cả nước: 7 SP 5 sao quốc gia, 155 SP 4 sao, 839 SP 3 sao), 36/171 làng nghề tham gia; KH 231/KH-UBND hướng tới 100% mã QR, ≥70% kênh bán hiện đại; toàn tỉnh đón >24,2 triệu khách (>3,3 triệu khách quốc tế, +48,56%) và Liên hoan Ẩm thực 2026 hạn chế nhựa dùng một lần.',
+      'Slide 16 (1 phút): Giảm nhịp nói, nghỉ 1,5 giây để khán giả cảm nhận hiệu ứng chuyển cảnh hòa tan ánh đèn lồng & hạt bụi vàng. Chốt lại 3 trụ thông điệp: Gìn giữ bằng chất lượng – Lan tỏa bằng công nghệ xanh – Tiếp nối bằng con người.'
     ];
 
     const SLIDE_TITLES = [
-      '01. Bìa mở đầu – Hương vị Cố đô',
-      '02. Dẫn nhập Di sản phi vật thể',
-      '03. Bản đồ 3 miền sinh thái',
-      '04. Ch.I – Thịt dê núi Hoa Lư',
-      '05. Ch.I – Dê tái chanh & Âm Dương',
-      '06. Ch.I – Cơm cháy Ninh Bình',
-      '07. Ch.II – Nem chua Yên Mạc',
-      '08. Ch.II – Mắm tép Gia Viễn',
-      '09. Ch.II – Miến lươn & Bánh trôi',
-      '10. Ch.III – Ốc núi Tam Điệp',
-      '11. Ch.III – Xôi trứng kiến & Cá kho gáo',
-      '12. Ch.III – Rượu cần Nho Quan',
-      '13. Ch.IV – Gỏi cá nhệch & Rượu Kim Sơn',
-      '14. Bảo tồn, OCOP 2026 & Du lịch xanh',
-      '15. Kết thúc truyền cảm hứng',
-      '16. Vinh danh Thành viên Tổ 4'
+      '01. Bìa mở đầu – Tổ 4: Ẩm thực & Sản vật Địa phương',
+      '02. Thành viên Tổ 4 – Đội ngũ Thực hiện',
+      '03. Dẫn nhập Di sản phi vật thể',
+      '04. Bản đồ 3 miền sinh thái',
+      '05. Ch.I – Thịt dê núi Hoa Lư',
+      '06. Ch.I – Dê tái chanh & Âm Dương',
+      '07. Ch.I – Cơm cháy Ninh Bình',
+      '08. Ch.II – Nem chua Yên Mạc',
+      '09. Ch.II – Mắm tép Gia Viễn',
+      '10. Ch.II – Miến lươn & Bánh trôi',
+      '11. Ch.III – Ốc núi Tam Điệp',
+      '12. Ch.III – Xôi trứng kiến & Cá kho gáo',
+      '13. Ch.III – Rượu cần Nho Quan',
+      '14. Ch.IV – Gỏi cá nhệch & Rượu Kim Sơn',
+      '15. Bảo tồn, OCOP 2026 & Du lịch xanh',
+      '16. Kết thúc truyền cảm hứng'
     ];
 
     /* ============================================================
@@ -3083,9 +3277,9 @@
       const prevCh = prevSlide.dataset.chapter;
       const nextCh = nextSlide.dataset.chapter;
       const isChapterCross = prevCh !== nextCh;
-      const isLanternFinale = targetIdx === 14 || targetIdx === 15;
+      const isLanternFinale = targetIdx === 15;
 
-      if ((prevIdx === 14 || prevIdx === 15) && targetIdx < 14) {
+      if (prevIdx === 15 && targetIdx < 15) {
         goldDust.stop();
       }
 
@@ -3122,7 +3316,7 @@
         setTimeout(() => {
           prevSlide.classList.remove('active');
           nextSlide.classList.add('active', 'chapter-zoom-in');
-          if (targetIdx === 13) runKpiCountUp(nextSlide);
+          if (targetIdx === 14) runKpiCountUp(nextSlide);
         }, 520);
 
         setTimeout(() => {
@@ -3137,7 +3331,7 @@
         nextSlide.classList.add('active', isForward ? 'parallax-enter-next' : 'parallax-enter-prev');
         currentIndex = targetIdx;
         updateChrome();
-        if (targetIdx === 13) setTimeout(() => runKpiCountUp(nextSlide), 180);
+        if (targetIdx === 14) setTimeout(() => runKpiCountUp(nextSlide), 180);
 
         setTimeout(() => {
           prevSlide.classList.remove('active');
@@ -3387,9 +3581,9 @@
     document.getElementById('btnPrev').addEventListener('click', () => goToSlide(currentIndex - 1));
     document.getElementById('btnNext').addEventListener('click', () => goToSlide(currentIndex + 1));
     document.getElementById('btnStartJourney').addEventListener('click', () => goToSlide(1));
+    document.getElementById('btnTeamNext').addEventListener('click', () => goToSlide(2));
     document.getElementById('btnReplay').addEventListener('click', () => goToSlide(0));
-    document.getElementById('btnToTeam4').addEventListener('click', () => goToSlide(15));
-    document.getElementById('btnReplayTeam').addEventListener('click', () => goToSlide(0));
+    document.getElementById('btnToTeam4').addEventListener('click', () => goToSlide(1));
 
     chapterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
